@@ -17,7 +17,7 @@ The goal of this lab is to learn how to use Op Amps to construct basic amplifier
 
 # Assembly Procedures DONE
 
-Part 1-Limits of Op Amps
+**Part 1-Limits of Op Amps**
 1. Build the unity gain inverting op amp circuit shown in figure 2.
 ![image](https://github.com/user-attachments/assets/69256f20-b4fb-46f5-a6de-48678931748c)
 
@@ -34,7 +34,7 @@ Part 1-Limits of Op Amps
 
 ![image](https://github.com/user-attachments/assets/e5b71f88-fdae-489f-a47a-57989c5ec5a8)
 
-Part 2-Op Amps and Frequency Response
+**Part 2-Op Amps and Frequency Response**
 1. Build the circuit shown in figure 5.
 
 ![image](https://github.com/user-attachments/assets/754343f9-3b67-4561-ad3e-3246f04bed1c)
