@@ -15,29 +15,37 @@ The goal of this lab is to learn how to use different pieces of electronic testi
 *  A 1 k&Omega trimmer potentiometer
 
 
-# Assembly Procedures
+# Assembly Procedures DONE
 
-1. We verified the resistance of the four given resistors
-- Turn on the Fluke DMM
-- Connect the positive and common leads to each side of the resistor
-- Read and record the value displayed in Ohms
+Part 1-Limits of Op Amps
+1. Build the unity gain inverting op amp circuit shown in figure 2.
+![image](https://github.com/user-attachments/assets/69256f20-b4fb-46f5-a6de-48678931748c)
 
-2. We set the Fluke DMM to read capacitance (F) and repeated step 1
+   a) Drive the voltage divider with the positive and the negative voltage supplies. To collect Vo vs Vi data, adjust the potentiometer to change the input voltage. Take at least 9 Vi values as you change the output from negative to positive saturation points and record the results in a table.
+   b) Create a graph showing the scattered points around the line for the expected gain.
+2. Build the moderate gain inverting op amp circuit shown in figure 3. The function generator is connected to Vi and use the oscilloscope to plot Vi and Vo in channels 1 and 2, respectively.
+![image](https://github.com/user-attachments/assets/eb1b08ba-613d-4dbf-b89f-9ed5b756279f)
 
-3. We compared the voltage on the DMM to the voltage on the Power Supply
-- Plug in and turn on the DC Power Supply
-- Set the main output current to the minimum
-- Set the voltage to +1.5V, then +7.0V, and then +12.0V
-- Set the front dial to read DC voltage
-- Measure each set of the voltages using the DMM (see image below)
- ![](https://media-hosting.imagekit.io//884af86395f546c8/IMG_5534.jpg?Expires=1833245721&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=XJbngwOE71kg3oJ34onGq5LDoxu~0J5GUpjcj0vnxj-vhe6XkyJx8nnBsrppF0MkJImGDdJEjQk8pjA53J-gvBqHY6yOvtJnb2HujUUoEDa-zuiAxJVdtoytB8SsRD1SRtgbwwMjOEpyY5yeWknYqtzBqeQZOXQZhPSKaOclOY5jtEU95f7ejhyhmkyYx6HeD4I6IqQQhshjTDNEE2K6WdGOHy-MzUKHp61sv-ymi5wzw8v09fTOxlxyxAVtDl0j-cO-4n4TfERdWk7RADIcp-P2qc2QM3iIIleSUlngMzYnczy4eMpTRIxdqbICMfq8sc7BVssHOe~4kqn4g4~4SA__)
-- Measure the value of the 3.3V/5.0V and 12V outputs and record
+   a) Measure and calculate the gain of the circuit using the oscilloscope.
+3.Build the high-gain inverting op amp circuit displayed in figure 4. Repeat tests from step 2 and record the data.
+![image](https://github.com/user-attachments/assets/e5b71f88-fdae-489f-a47a-57989c5ec5a8)
 
-4. Observe the signal on the oscilloscope
-- Connect a 10 k&Omega; resistor to the Function Generator
-- Set the Function Generator to produce a 2kHz sine wave with maximum amplitude (see image below)
-![](https://media-hosting.imagekit.io//026a0ffcc01a4a6f/IMG_5538.jpg?Expires=1833248909&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=2m3s4oFSyXWc~-FbbUQGCLlg34SO-JQtlqwot4o2t2F--E-4YgsxdjDxqeOuKsls4DdYfdtR8tMg4VPkqaKTPUAP3yFahxkSuI2SYyR0CiNjyl~Lk8TZvh57~103IST1gsw3BLuNCrrUxrP2kQl~1nfEoQ0iAloua5dOuOxE4NuujxdNVvR0o8YUihpexqzDXCPayVSNwv~icdGYEvvYgUpgGVmVyqCF8YYQOlKNDZS3-uU0rljB9vWhndcG4sAwbJ8v2f0OLsv6pVYi45n12nS-3KygbXEH6LGOQNusp87OOz1-gyOIctuYstVSGtDjX1F9XUMfCXJCAQGVmuaMXg__)
-- Measure the amplitude and frequency of the wave using 4 different methods: Counting squares on the O-Scope, Using the moveable cursors on the O-Scope, Using the measurement feature on the O-Scope, and using the Fluke DMM.
+Part 2-Op Amps and Frequency Response
+1. Build the circuit shown in figure 5.
+![image](https://github.com/user-attachments/assets/754343f9-3b67-4561-ad3e-3246f04bed1c)
+
+   a)Verify the the input and output voltages are the same. Connect the function generator to Vi and the oscilloscope to Vi and Vo to collect Vo vs. Vi data.
+   b) Estimate the gain for this circuit. Increase the frequency to find the frequency limit. Record the limit.
+2. Build the integrating op amp circuit shown in figure 6.
+![image](https://github.com/user-attachments/assets/9e623e16-5e13-46ee-817b-c55ad5bbab15)
+
+   a) Connect the function generator to observe the input and output wave forms for 10 kHz, 2Vp-p, sine, square, and triangle waves.
+   b)Change the voltage and frequency to observe the differences. Note any differences found.
+3. Build the differentiating op-amp circuit shown in figure 7. 
+![image](https://github.com/user-attachments/assets/91f9b60a-f9b5-440c-a7da-acf71ab39416)
+   a) Connect the function generator to observe and sketch the input and output waveforms for 1 kHz, v2Vp-p, sine, square, and triangle waves.
+   b) Change the voltage and frequency to observe differences. Note any found.
+
 
 # Test Equipment DONE
 1. Digital Multimeter
