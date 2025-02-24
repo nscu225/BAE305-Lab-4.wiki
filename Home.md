@@ -84,7 +84,11 @@ The results obtained for step 1 of this lab are shown in the table below.
 |-14|14.02|
 |-12|12.03|
 |-5|5.03|
-|-5|5.03|
+|0|0.001|
+|5|-5.002|
+|12|-12.01|
+|14|-13.63|
+|15|-13.63|
 
 3. The results obtained for step 3 of this lab are shown in the table below.
 
