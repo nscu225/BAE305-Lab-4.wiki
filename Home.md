@@ -22,30 +22,40 @@ Part 1-Limits of Op Amps
 ![image](https://github.com/user-attachments/assets/69256f20-b4fb-46f5-a6de-48678931748c)
 
    a) Drive the voltage divider with the positive and the negative voltage supplies. To collect Vo vs Vi data, adjust the potentiometer to change the input voltage. Take at least 9 Vi values as you change the output from negative to positive saturation points and record the results in a table.
+
    b) Create a graph showing the scattered points around the line for the expected gain.
+
 2. Build the moderate gain inverting op amp circuit shown in figure 3. The function generator is connected to Vi and use the oscilloscope to plot Vi and Vo in channels 1 and 2, respectively.
 ![image](https://github.com/user-attachments/assets/eb1b08ba-613d-4dbf-b89f-9ed5b756279f)
 
    a) Measure and calculate the gain of the circuit using the oscilloscope.
+
 3.Build the high-gain inverting op amp circuit displayed in figure 4. Repeat tests from step 2 and record the data.
+
 ![image](https://github.com/user-attachments/assets/e5b71f88-fdae-489f-a47a-57989c5ec5a8)
 
 Part 2-Op Amps and Frequency Response
 1. Build the circuit shown in figure 5.
+
 ![image](https://github.com/user-attachments/assets/754343f9-3b67-4561-ad3e-3246f04bed1c)
 
    a)Verify the the input and output voltages are the same. Connect the function generator to Vi and the oscilloscope to Vi and Vo to collect Vo vs. Vi data.
+
    b) Estimate the gain for this circuit. Increase the frequency to find the frequency limit. Record the limit.
+
 2. Build the integrating op amp circuit shown in figure 6.
 ![image](https://github.com/user-attachments/assets/9e623e16-5e13-46ee-817b-c55ad5bbab15)
 
    a) Connect the function generator to observe the input and output wave forms for 10 kHz, 2Vp-p, sine, square, and triangle waves.
+
    b)Change the voltage and frequency to observe the differences. Note any differences found.
+
 3. Build the differentiating op-amp circuit shown in figure 7. 
 ![image](https://github.com/user-attachments/assets/91f9b60a-f9b5-440c-a7da-acf71ab39416)
-   a) Connect the function generator to observe and sketch the input and output waveforms for 1 kHz, v2Vp-p, sine, square, and triangle waves.
-   b) Change the voltage and frequency to observe differences. Note any found.
 
+   a) Connect the function generator to observe and sketch the input and output waveforms for 1 kHz, v2Vp-p, sine, square, and triangle waves.
+
+   b) Change the voltage and frequency to observe differences. Note any found.
 
 # Test Equipment DONE
 1. Digital Multimeter
