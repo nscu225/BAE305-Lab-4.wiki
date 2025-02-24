@@ -4,8 +4,8 @@ By: Kynady Thomas and Natalie Cupples
 
 February 24, 2025
 
-# Summary
-The goal of this lab is to learn how to use different pieces of electronic testing equipment for future labs. To do this, we practiced generating and measuring resistance, voltage and capacitance using a Digital Multimeter, an oscilloscope, a Function Generator, and a Direct Current Power Supply. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki. At the end of this lab, we successfully operated different electronics and recorded data for various components.
+# Summary DONE
+The goal of this lab is to learn how to use Op Amps to construct basic amplifier and signal conditioning circuits and to observe the performance limitations of the devices. To achieve our goal, we built inverting amplifying circuits, low, moderate, and high gain circuits, a voltage follower, and integrating and differentiating circuits. Finally, we created a repository in github to store our lab report detailing our results. This report is stored in this repository as a wiki. 
 
 # Materials DONE
 *  A Bread Board
