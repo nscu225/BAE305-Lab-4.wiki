@@ -104,7 +104,7 @@ The results obtained for step 1 of this lab are shown in the table below.
 
 **Table 1-Component Values Table**
 |Component|Expected Value|Measured Value|
-|----------|----------|
+|----------|----------|----------|
 |R1|1.1 k&Omega|0.982 k&Omega|
 |R2|4.7 k&Omega|4.661 k&Omega|
 |R3|8.2 k&Omega|8.05 k&Omega|
