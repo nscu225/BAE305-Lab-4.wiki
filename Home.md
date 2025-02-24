@@ -64,15 +64,24 @@ The goal of this lab is to learn how to use Op Amps to construct basic amplifier
 4. 2 x DC Power Supply
 
 # Test Procedures
-* Determine the color code, expected resistance and tolerance, and maximum and minimum values. In addition, measure the resistance of the resistor using the DMM. Summarize the results in a table. 
-* Measure the capacitance of each capacitor by first estimating the value and then measuring the actual value using the DMM.
-* Plug in the D.C. Power Supply and turn it on. Identify the settings, knobs, and display values. Set the main output current to 0.25 A and set the voltage to +1.5V, then +7V, and then +12V. Measure each voltage using the DMM. 
-* Repeat previous step in the 3.3/5V and 12V outputs.
-* Connect a 10k resistor to the output of the Function Generator to produce a 2kHz sine wave of maximum amplitude and observe the signal using the oscilloscope. Measure the amplitude and frequency of the wave the following ways:
-1. "Counting Squares" on the oscilloscope screen.
-2. Using the moveable cursors on the oscilloscope.
-3. Using the measurement features of the oscilloscope.
-4. Using the DMM.
+**Part 1-Limits of Op Amps**
+1. Build the circuit shown in figure 2.
+   a) Drive the voltage divider with the positive and negative voltage supplies. Adjust the potentiometer to change the input voltage to collect Vo vs. Vi data. We recorded values at Vi=-15,-14,-12,-5,0,5,12,14,15.
+   b) Create a graph displaying the results.
+2. Construct the circuit shown in figure 3. Connect Vi to the function generator and use the oscilloscope to plot Vi and Vo in channels 1 and 2, respectively.
+   a) Measure and calculate the gain of the circuit using the oscilloscope.
+3. Build the circuit shown in figure 3. Connect the function generator to Vi and use the oscilloscope to plot Vi and Vo in channels 1 and 2.
+   a) Use the oscilloscope to measure and calculate the gain of the circuit.
+**Part 2-Op Amps and Frequency Response**
+1. Build the circuit shown in figure 5.
+   a) Verify that the input and output voltages are the same. To collect Vo vs. Vi data, connect the function generator to Vi and the oscilloscope to Vi and Vo.
+   b) Estimate the gain for this circuit. Increase the frequency using the function generator to find and record the frequency limit of the 741 op amp.
+2. Build the circuit shown in figure 6. 
+   a) Connect the function generator to observe and sketch the input and output wave forms for 10 kHz, 2Vp-p, sine, square, and triangle waves.
+   b) Adjust the voltage and frequency to observe changes in the waveforms. Note any differences.
+3. Build the circuit shown in figure 7.
+   a)Connect the function generator to observe and sketch the input and output wave forms for 10 kHz, 2Vp-p, sine, square, and triangle waves.
+   b) Adjust the voltage and frequency to observe changes in the waveforms. Note any differences.
 
 # Test Results
 
