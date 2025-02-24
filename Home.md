@@ -63,24 +63,39 @@ The goal of this lab is to learn how to use Op Amps to construct basic amplifier
 3. Function Generator
 4. 2 x DC Power Supply
 
-# Test Procedures
+# Test Procedures DONE
 **Part 1-Limits of Op Amps**
 1. Build the circuit shown in figure 2.
+
    a) Drive the voltage divider with the positive and negative voltage supplies. Adjust the potentiometer to change the input voltage to collect Vo vs. Vi data. We recorded values at Vi=-15,-14,-12,-5,0,5,12,14,15.
+
    b) Create a graph displaying the results.
+
 2. Construct the circuit shown in figure 3. Connect Vi to the function generator and use the oscilloscope to plot Vi and Vo in channels 1 and 2, respectively.
+
    a) Measure and calculate the gain of the circuit using the oscilloscope.
+
 3. Build the circuit shown in figure 3. Connect the function generator to Vi and use the oscilloscope to plot Vi and Vo in channels 1 and 2.
+
    a) Use the oscilloscope to measure and calculate the gain of the circuit.
+
 **Part 2-Op Amps and Frequency Response**
 1. Build the circuit shown in figure 5.
+
    a) Verify that the input and output voltages are the same. To collect Vo vs. Vi data, connect the function generator to Vi and the oscilloscope to Vi and Vo.
+
    b) Estimate the gain for this circuit. Increase the frequency using the function generator to find and record the frequency limit of the 741 op amp.
+
 2. Build the circuit shown in figure 6. 
+
    a) Connect the function generator to observe and sketch the input and output wave forms for 10 kHz, 2Vp-p, sine, square, and triangle waves.
+
    b) Adjust the voltage and frequency to observe changes in the waveforms. Note any differences.
+
 3. Build the circuit shown in figure 7.
-   a)Connect the function generator to observe and sketch the input and output wave forms for 10 kHz, 2Vp-p, sine, square, and triangle waves.
+
+   a) Connect the function generator to observe and sketch the input and output wave forms for 10 kHz, 2Vp-p, sine, square, and triangle waves.
+
    b) Adjust the voltage and frequency to observe changes in the waveforms. Note any differences.
 
 # Test Results
