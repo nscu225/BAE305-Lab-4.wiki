@@ -4,10 +4,10 @@ By: Kynady Thomas and Natalie Cupples
 
 February 24, 2025
 
-# Summary DONE
+# Summary 
 The goal of this lab is to learn how to use Op Amps to construct basic amplifier and signal conditioning circuits and to observe the performance limitations of the devices. To achieve our goal, we built inverting amplifying circuits, low, moderate, and high gain circuits, a voltage follower, and integrating and differentiating circuits. Finally, we created a repository in github to store our lab report detailing our results. This report is stored in this repository as a wiki. 
 
-# Materials DONE
+# Materials
 *  A Bread Board
 *  9 Resistors (1 k&Omega, 4.7 k&Omega, 8.2 k&Omega, 2 x 68 k&Omega, 150 k&Omega, 270 k&Omega, 330 k&Omega, and 1.5 M&Omega
 *  2 Capacitors (1 nF and 100 nF)
@@ -15,7 +15,7 @@ The goal of this lab is to learn how to use Op Amps to construct basic amplifier
 *  A 1 k&Omega trimmer potentiometer
 
 
-# Assembly Procedures DONE
+# Assembly Procedures
 
 **Part 1-Limits of Op Amps**
 1. Build the unity gain inverting op amp circuit shown in figure 2.
@@ -57,13 +57,13 @@ The goal of this lab is to learn how to use Op Amps to construct basic amplifier
 
    b) Change the voltage and frequency to observe differences. Note any found.
 
-# Test Equipment DONE
+# Test Equipment
 1. Digital Multimeter
 2. Oscilloscope
 3. Function Generator
 4. 2 x DC Power Supply
 
-# Test Procedures DONE
+# Test Procedures
 **Part 1-Limits of Op Amps**
 1. Build the circuit shown in figure 2.
 
@@ -132,27 +132,15 @@ The results obtained for step 1 of this lab are shown in the table below.
 |14|-13.63|
 |15|-13.63|
 
-3. The results obtained for step 3 of this lab are shown in the table below.
-
-**Table 3-Voltages Connected to Power Supply**
-|Expected Value (V)|Measured Value (V)|3.3/5V Output (V)|12V Output (V)|
-|----------|----------|----------|----------|
-|+1.5|1.503|5.18|11.99|
-|+7|7.0|5.18|11.99|
-|+12|12.0|5.18|11.99|
-
-4. The results obtained for step 4 of this lab are shown in the table below.
-
-**Table 4-Voltages Connected to Power Supply**
-|Method of Measurement|Measured Amplitude (V)|Measured Frequency (kHz)|
-|----------|----------|----------|
-|Counting Squares|6.25|2.1|
-|Moveable Cursors|6.56|2.27|
-|Measurement Features|6.5|2.26|
-|Fluke DMM|4.38|2.26|
+![](https://media-hosting.imagekit.io//ef0ad237614b4f78/Screen%20Shot%202025-02-24%20at%205.29.48%20PM.png?Expires=1835044411&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=XjZ4SgL4O0BlYmDQKoz26lDCLC1Gg5hI8-6Y3~4NPozuZkvB5nc5IZKRCm8E7t-7ELvEUnC2rfqBFFLsroaOniu6ALe7qby3BkoopJcsmGwNZRB2GOoDZFG9WFOfWpyw6nk6Qzz8ozYS5F8Y~yjdwXfRz7bBW57Ha7Eu2TZWRvflJ0l9tmEJtue5t8FvlMI5xaWE5ckTIsPyf022xJUJ4nz01C9i-uEaLl8dLcz-x5qakfrbDJlzA753Lb5LhWCEyxySI-1w-ECjwnlcGj~Uxxph4PHytCVBw3twDCNUMN0q8liuh3vts8liv7XJMRKy-4dgAaLwesfPbcA2-B3eqA__)
 
 # Discussion
+We were able to determine that all resistors and capacitors fell within the tolerance, as shown in Table 1. When collecting the Vo vs. Vi data, we found that as Vi increases, Vo decreases, as shown in Table 2 and the scatterplot. Some points of interest from this data are when Vi=14 and 15 (and -14 and -15), the values are very similar, indicating that the voltage out has reached a maximum (and minimum). For part 1.c of this lab, the oscilloscope had the voltage gain at about -50 V. However, when we actually calculated this value, we got -40.244 V. Similarly, for #2, the oscilloscope showed a voltage gain of about -1000 V when we found it to be -1500 V. We also determined that op-amp circuits with higher resistance loads tend to have more accurate maximum output voltages. In addition to this, we learned that while usually negligible, LM741 op amps are not perfectly symmetrical and can vary by 1 or 2 volts. 
+
+For part 2 of this lab, we had trouble with finding any values for the three different circuits (Dr. Jarro said something might be wrong with our breadboard). However, for 1.a, we calculated that the estimated voltage gain is 1.1 V and the frequency limit is 15 kHz for the 741 op amp. We did not get to finish the remainder of the lab.
+
 
 
 # Conclusion
-In summary, all of the resistors fell in tolerance after taking into account the resistance in the cables of the DMM. Two of the four capacitors were measured to be what they were estimated to be. Capacitor 1 displayed an "out of range" message on the DMM when the measurement was taken. We discovered that the D.C. Power Supply supplies approximately the voltage and current that it is set to. We used four methods to determine the amplitude and frequency and found that the four methods produced similar measurements. Three of the four methods used to measure amplitude produced similar measurements with the other producing a smaller amplitude due to RMS. We found that using the measurement features on the oscilloscope was the most efficient way to measure amplitude and frequency.
+In summary, all of the resistors and capacitors fell in tolerance and were okayed to use in the lab. For Part 1, we determined that when the voltage in increases, the voltage out decreases given a unity gain inverting op amp circuit. We also found that when given a moderate/high gain inverting op amp circuit, the voltage gain is Rf/Rin. These values calculated out to be 40.244 V and 1500 V for 1.c and 2, respectively. For Part 2 of the lab, we determined that the voltage gain for 1.a is 1.1 V and that the op-amp has a frequency limit of about 15 kHz. 
+
