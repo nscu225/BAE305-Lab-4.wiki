@@ -9,7 +9,7 @@ The goal of this lab is to learn how to use Op Amps to construct basic amplifier
 
 # Materials
 *  A Bread Board
-*  9 Resistors (1 k&Omega, 4.7 k&Omega, 8.2 k&Omega, 2 x 68 k&Omega, 150 k&Omega, 270 k&Omega, 330 k&Omega, and 1.5 M&Omega
+*  9 Resistors (1 k&Omega;, 4.7 k&Omega;, 8.2 k&Omega;, 2 x 68 k&Omega;, 150 k&Omega;, 270 k&Omega;, 330 k&Omega;, and 1.5 M&Omega;)
 *  2 Capacitors (1 nF and 100 nF)
 *  An LM741 Op Amp
 *  A 1 k&Omega trimmer potentiometer
@@ -105,15 +105,15 @@ The results obtained for step 1 of this lab are shown in the table below.
 **Table 1-Component Values Table**
 |Component|Expected Value|Measured Value|
 |----------|----------|----------|
-|R1|1.1 k&Omega|0.982 k&Omega|
-|R2|4.7 k&Omega|4.661 k&Omega|
-|R3|8.2 k&Omega|8.05 k&Omega|
-|R4|68 k&Omega|66.8 k&Omega|
-|R5|68 k&Omega|66.9 k&Omega|
-|R6|150 k&Omega|147.8 k&Omega|
-|R7|270 k&Omega|266.1 k&Omega|
-|R8|330 k&Omega|326.1 k&Omega|
-|R9|1.5 M&Omega|1.504 M&Omega|
+|R1|1.1 k&Omega;|0.982 k&Omega;|
+|R2|4.7 k&Omega;|4.661 k&Omega;|
+|R3|8.2 k&Omega;|8.05 k&Omega;|
+|R4|68 k&Omega;|66.8 k&Omega;|
+|R5|68 k&Omega;|66.9 k&Omega;|
+|R6|150 k&Omega;|147.8 k&Omega;|
+|R7|270 k&Omega;|266.1 k&Omega;|
+|R8|330 k&Omega;|326.1 k&Omega;|
+|R9|1.5 M&Omega;|1.504 M&Omega;|
 |C1|1 nF|0.992 nF|
 |C2|100 nF|98.9 nF|
    
